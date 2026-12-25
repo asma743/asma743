@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Asma 👋
 
-<!--
-**asma743/asma743** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Student | Aspiring Full-Stack Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science student interested in web development. I enjoy learning new technologies and building practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning: Full-Stack Development
+- 💻 Technologies: HTML, CSS, JavaScript, PHP, MySQL, C#, ASP.NET
+- 🔭 Working on: Web development projects
+- 🎯 Goal: Become a skilled software developer
+
+## Skills & Technologies
+
+- Frontend: HTML, CSS, JavaScript
+- Backend: PHP, C#, ASP.NET
+- Database: MySQL, SQL Server
+- Tools: Git, GitHub, VS Code
+
+## Featured Project
+
+- [CodeAlpha-Practice](https://github.com/asma743/CodeAlpha-Practice) — My practice website built with HTML, CSS and JavaScript.
+
+## Connect With Me
+
+- GitHub: https://github.com/asma743
